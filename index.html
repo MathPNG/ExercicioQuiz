@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz de Conhecimentos Gerais</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="quiz-section">
+        <h1>Quiz de Conhecimentos Gerais</h1>
+
+        <form id="quiz-form">
+            <section class="questoes">
+                <h3>1. Em que país fica o Taj Mahal?</h3>
+                <label><input type="radio" name="q1" value="A" onclick="desabilitarOptions('q1'), playSound()" required> A) Rússia</label><br>
+                <label><input type="radio" name="q1" value="B" onclick="desabilitarOptions('q1'), playSound()" required> B) índia</label><br>
+                <label><input type="radio" name="q1" value="C" onclick="desabilitarOptions('q1'), playSound()" required> C) Croácia</label><br>
+                <label><input type="radio" name="q1" value="D" onclick="desabilitarOptions('q1'), playSound()" required> D) Brasil</label><br>
+                <label><input type="radio" name="q1" value="E" onclick="desabilitarOptions('q1'), playSound()" required> E) Bangladesh</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>2. Qual o primeiro livro do Novo Testamento da Bíblia?</h3>
+                <label><input type="radio" name="q2" value="A" onclick="desabilitarOptions('q2'), playSound()" required> A) João</label><br>
+                <label><input type="radio" name="q2" value="B" onclick="desabilitarOptions('q2'), playSound()" required> B) Êxodo</label><br>
+                <label><input type="radio" name="q2" value="C" onclick="desabilitarOptions('q2'), playSound()" required> C) Mateus</label><br>
+                <label><input type="radio" name="q2" value="D" onclick="desabilitarOptions('q2'), playSound()" required> D) Apocalipse</label><br>
+                <label><input type="radio" name="q2" value="E" onclick="desabilitarOptions('q2'), playSound()" required> E) Levíticos</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>3. Qual a raiz quadrada de 289?</h3>
+                <label><input type="radio" name="q3" value="A" onclick="desabilitarOptions('q3'), playSound()" required> A) 12</label><br>
+                <label><input type="radio" name="q3" value="B" onclick="desabilitarOptions('q3'), playSound()" required> B) 17</label><br>
+                <label><input type="radio" name="q3" value="C" onclick="desabilitarOptions('q3'), playSound()" required> C) 13</label><br>
+                <label><input type="radio" name="q3" value="D" onclick="desabilitarOptions('q3'), playSound()" required> D) 23</label><br>
+                <label><input type="radio" name="q3" value="E" onclick="desabilitarOptions('q3'), playSound()" required> E) 19</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>4. Qual o maior osso do corpo humano?</h3>
+                <label><input type="radio" name="q4" value="A" onclick="desabilitarOptions('q4'), playSound()" required> A) Tíbia</label><br>
+                <label><input type="radio" name="q4" value="B" onclick="desabilitarOptions('q4'), playSound()" required> B) Fíbula</label><br>
+                <label><input type="radio" name="q4" value="C" onclick="desabilitarOptions('q4'), playSound()" required> C) Estribo</label><br>
+                <label><input type="radio" name="q4" value="D" onclick="desabilitarOptions('q4'), playSound()" required> D) Úmero</label><br>
+                <label><input type="radio" name="q4" value="E" onclick="desabilitarOptions('q4'), playSound()" required> E) Fêmur</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>5. Qual o nome do inventor da Ferrari?</h3>
+                <label><input type="radio" name="q5" value="A" onclick="desabilitarOptions('q5'), playSound()" required> A) Fernando Ferrari</label><br>
+                <label><input type="radio" name="q5" value="B" onclick="desabilitarOptions('q5'), playSound()" required> B) Enzo Ferrari</label><br>
+                <label><input type="radio" name="q5" value="C" onclick="desabilitarOptions('q5'), playSound()" required> C) Mathias Ferrari</label><br>
+                <label><input type="radio" name="q5" value="D" onclick="desabilitarOptions('q5'), playSound()" required> D) Lucca Ferrari</label><br>
+                <label><input type="radio" name="q5" value="E" onclick="desabilitarOptions('q5'), playSound()" required> E) Mike Ferrari</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>6. Em que região do Brasil fica localizado o bioma Caatinga?</h3>
+                <label><input type="radio" name="q6" value="A" onclick="desabilitarOptions('q6'), playSound()" required> A) Nordeste</label><br>
+                <label><input type="radio" name="q6" value="B" onclick="desabilitarOptions('q6'), playSound()" required> B) Norte</label><br>
+                <label><input type="radio" name="q6" value="C" onclick="desabilitarOptions('q6'), playSound()" required> C) Sul</label><br>
+                <label><input type="radio" name="q6" value="D" onclick="desabilitarOptions('q6'), playSound()" required> D) Sudeste</label><br>
+                <label><input type="radio" name="q6" value="E" onclick="desabilitarOptions('q6'), playSound()" required> E) Centro-Oeste</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>7. O Poutine é uma comida originária de qual país?</h3>
+                <label><input type="radio" name="q7" value="A" onclick="desabilitarOptions('q7'), playSound()" required> A) França</label><br>
+                <label><input type="radio" name="q7" value="B" onclick="desabilitarOptions('q7'), playSound()" required> B) Guiana Francesa</label><br>
+                <label><input type="radio" name="q7" value="C" onclick="desabilitarOptions('q7'), playSound()" required> C) Dinamarca</label><br>
+                <label><input type="radio" name="q7" value="D" onclick="desabilitarOptions('q7'), playSound()" required> D) Inglaterra</label><br>
+                <label><input type="radio" name="q7" value="E" onclick="desabilitarOptions('q7'), playSound()" required> E) Canadá</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>8. Qual desses é um peixe de água salgada?</h3>
+                <label><input type="radio" name="q8" value="A" onclick="desabilitarOptions('q8'), playSound()" required> A) Garoupa</label><br>
+                <label><input type="radio" name="q8" value="B" onclick="desabilitarOptions('q8'), playSound()" required> B) Tilápia</label><br>
+                <label><input type="radio" name="q8" value="C" onclick="desabilitarOptions('q8'), playSound()" required> C) Pacu</label><br>
+                <label><input type="radio" name="q8" value="D" onclick="desabilitarOptions('q8'), playSound()" required> D) Lambari</label><br>
+                <label><input type="radio" name="q8" value="E" onclick="desabilitarOptions('q8'), playSound()" required> E) Tucunaré</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>9. Qual dessas obras foi feita por Pablo Picasso?</h3>
+                <label><input type="radio" name="q9" value="A" onclick="desabilitarOptions('q9'), playSound()" required> A) Guernica</label><br>
+                <label><input type="radio" name="q9" value="B" onclick="desabilitarOptions('q9'), playSound()" required> B) Homem Vitruviano</label><br>
+                <label><input type="radio" name="q9" value="C" onclick="desabilitarOptions('q9'), playSound()" required> C) Abaporu</label><br>
+                <label><input type="radio" name="q9" value="D" onclick="desabilitarOptions('q9'), playSound()" required> D) Marylins</label><br>
+                <label><input type="radio" name="q9" value="E" onclick="desabilitarOptions('q9'), playSound()" required> E) Ironia do Policial Negro</label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>10. Qual o nome do buraco negro localizado no centro da Via Láctea?</h3>
+                <label><input type="radio" name="q10" value="A" onclick="desabilitarOptions('q10'), playSound()" required> A) Sagitarius A*</label><br>
+                <label><input type="radio" name="q10" value="B" onclick="desabilitarOptions('q10'), playSound()" required> B) TON 618</label><br>
+                <label><input type="radio" name="q10" value="C" onclick="desabilitarOptions('q10'), playSound()" required> C) M87</label><br>
+                <label><input type="radio" name="q10" value="D" onclick="desabilitarOptions('q10'), playSound()" required> D) Calisto</label><br>
+                <label><input type="radio" name="q10" value="E" onclick="desabilitarOptions('q10'), playSound()" required> E) Ganímedes</label><br>
+            </section>  
+
+            <button type="button" id="submitQuizId" onclick="submitQuiz()">Enviar Respostas</button>
+            <button type="button" id="resetButton" onclick="resetQuiz()" disabled>Responder Novamente</button>
+
+        </form>
+
+        <audio src="som/falha0a3.mp3" id="falha0a3"></audio>
+        <audio src="som/falha4a6.mp3" id="falha4a6"></audio>
+        <audio src="som/ganhou.mp3" id="ganhou"></audio>
+
+        <section id="resultado"></section>
+    </main>
+</body>
+</html>
